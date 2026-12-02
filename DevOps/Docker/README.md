@@ -519,6 +519,6 @@ docker compose down              # stop and remove the stack
 
 ### 🎉 Happy Containerizing!
 
-**Made with ❤️ for DevOps learners** · ⭐ Star this repo if it helped you
+
 
 </div>
