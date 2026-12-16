@@ -1,7 +1,5 @@
 # 📘 Kubernetes Notes: The Complete Hands-On Guide
 
-*Concepts, manifests and practicals for students · Updated December 2026*
-
 > 💡 **How to use these notes:** every object follows the same pattern: **What it is → Why it exists → Manifest → Commands → Remember**. Type the YAML yourself and run the commands. That is how Kubernetes sticks.
 
 ## 🗺️ What's Inside
